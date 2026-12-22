@@ -1,7 +1,10 @@
 *~
+\#*#
+
 tutorial/
 eln-cache/
 auto-save-list/
-
+tree-sitter/
+projects
 elpa/
 ido.last
