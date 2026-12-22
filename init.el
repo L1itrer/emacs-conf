@@ -49,6 +49,10 @@
 (load-file "~/.emacs.d/vendor/jai-mode.el")
 (require 'jai-mode)
 
+(load-file "~/.emacs.d/vendor/simpc-mode.el")
+(require 'simpc-mode)
+(add-to-list 'auto-mode-alist '("\\.[hc]\\(pp\\)?\\'" . simpc-mode))
+
 ; (load-file "~/.emacs.d/vendor/jai-ts-mode.el")
 ; (require 'jai-ts-mode)
 
